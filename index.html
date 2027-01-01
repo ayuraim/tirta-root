@@ -1,1 +1,94 @@
 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TIRTA-ROOT: inovasi kendi kulit kopi, eksplorasi 3D, simulasi AR berbasis web, dan edukasi irigasi pertanian." />
+  <meta name="theme-color" content="#f4f0e6" />
+  <title>TIRTA-ROOT | Learn • Grow • Sustain</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="TIRTA-ROOT beranda"><img src="assets/tirta-root-logo.webp" alt="Logo TIRTA-ROOT"><span>TIRTA-ROOT<small>LEARN • GROW • SUSTAIN</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+  <nav id="mainNav"><a href="#home">Beranda</a><a href="#about">Tentang</a><a href="#explore">Jelajahi Kendi</a><a href="#learn">Edukasi</a><a href="#videos">Video</a><a href="#ar">AR & QR</a><a class="nav-cta" href="#contact">Kontak</a></nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="hero-copy"><p class="eyebrow"><span></span> INOVASI PERTANIAN • EDUKASI DIGITAL</p><h1>Dari kulit kopi,<br><em>tumbuh</em> masa depan.</h1>
+      <p class="hero-text">Mengenal inovasi kendi berbahan campuran tanah liat dan limbah kulit buah kopi, sekaligus mempelajari prinsip irigasi kendi melalui pengalaman digital yang interaktif.</p>
+      <div class="hero-actions"><a class="button button-primary" href="#explore">Jelajahi kendi <span>↗</span></a><a class="text-link" href="#learn">Pelajari irigasi kendi ↓</a></div>
+      <div class="hero-note"><span class="note-icon">✳</span><span>Memadukan potensi bahan lokal dengan pembelajaran pertanian berkelanjutan.</span></div>
+    </div>
+    <div class="hero-visual"><div class="hero-image"></div><div class="hero-stamp"><span>ROOTED IN</span><strong>LOCAL<br>INNOVATION</strong><span>GROW WITH PURPOSE</span></div><div class="hero-caption">AIR • TANAH • AKAR • KEHIDUPAN</div></div>
+  </section>
+
+  <section class="intro section-wrap" id="about">
+    <div class="section-kicker">01 / TENTANG TIRTA-ROOT</div><div class="intro-grid"><h2>Inovasi yang<br><em>berakar lokal.</em></h2>
+      <div><p>TIRTA-ROOT mengusulkan pemanfaatan limbah kulit buah kopi sebagai bahan tambahan dalam kendi tanah liat untuk mengembangkan media irigasi pasif berbasis rembesan air.</p><p>Inovasi ini dilengkapi gantungan kunci dengan QR Code yang mengarahkan pengguna ke website edukasi dan pengalaman visualisasi 3D/AR.</p><span class="small-label">Informasi formulasi dan kinerja produk tetap perlu dibuktikan melalui pengujian material serta uji tanam.</span></div>
+    </div>
+    <div class="principle-row"><article><b>01</b><strong>Bahan lokal</strong><span>Tanah liat dan limbah kulit buah kopi.</span></article><article><b>02</b><strong>Irigasi pasif</strong><span>Rembesan air melalui dinding kendi berpori.</span></article><article><b>03</b><strong>Edukasi digital</strong><span>QR Code, visualisasi 3D, dan AR berbasis web.</span></article></div>
+  </section>
+
+  <section class="explore-section" id="explore"><div class="section-wrap">
+    <div class="section-heading"><div><div class="section-kicker">02 / INTERACTIVE PRODUCT</div><h2>Kenali kendi<br><em>dari setiap sisi.</em></h2></div><p>Putar model 3D, perbesar untuk mengamati bentuk, lalu pilih topik untuk memahami rancangan material dan prinsip kerja TIRTA-ROOT.</p></div>
+    <div class="explorer">
+      <div class="viewer-panel"><div class="viewer-top"><span><i></i> 3D PRODUCT EXPLORER</span><span class="drag-hint">DRAG • ZOOM • ROTATE</span></div>
+        <model-viewer id="potModel" src="assets/tirta-root-kendi-concept.glb" alt="Model konseptual 3D kendi TIRTA-ROOT" camera-controls auto-rotate rotation-per-second="12deg" shadow-intensity="0.7" exposure="1.05" environment-image="neutral" camera-orbit="25deg 72deg 3.6m" min-camera-orbit="auto 25deg 2m" max-camera-orbit="auto 110deg 7m" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto" interaction-prompt="auto">
+          <button class="ar-hotspot" slot="hotspot-rim" data-position="0m 1.92m 0m" data-normal="0m 1m 0m" aria-label="Informasi leher kendi">LEHER</button>
+          <button class="ar-hotspot" slot="hotspot-wall" data-position="0.72m 1.0m 0m" data-normal="1m 0m 0m" aria-label="Informasi dinding kendi">DINDING</button>
+          <button class="ar-hotspot" slot="hotspot-base" data-position="0m 0.2m 0.4m" data-normal="0m 0m 1m" aria-label="Informasi dasar kendi">DASAR</button>
+          <div class="model-loading" slot="poster">Menyiapkan model kendi 3D…</div>
+        </model-viewer>
+        <div class="viewer-bottom"><span>MODEL KONSEPTUAL • 360°</span><button id="resetView" type="button">↺ Atur ulang</button></div>
+        <p class="model-status" id="modelStatus" aria-live="polite">Geser untuk memutar • cubit atau scroll untuk memperbesar</p>
+      </div>
+      <aside class="info-panel"><p class="eyebrow">EXPLORE THE DETAILS</p><h3>Jelajahi bagian kendi</h3><p class="muted">Pilih topik untuk membuka penjelasan.</p>
+        <div class="topic-list">
+          <button class="topic active" data-topic="material"><span>01</span><b>Material kulit kopi</b><span>↗</span></button>
+          <button class="topic" data-topic="pores"><span>02</span><b>Struktur pori</b><span>↗</span></button>
+          <button class="topic" data-topic="water"><span>03</span><b>Perjalanan air</b><span>↗</span></button>
+          <button class="topic" data-topic="roots"><span>04</span><b>Zona perakaran</b><span>↗</span></button>
+          <button class="topic" data-topic="formulation"><span>05</span><b>Rancangan formulasi</b><span>↗</span></button>
+        </div>
+        <div class="topic-detail" aria-live="polite"><span class="detail-tag" id="detailTag">MATERIAL</span><h4 id="detailTitle">Kulit buah kopi sebagai bahan tambahan</h4><p id="detailText">Limbah kulit buah kopi (coffee pulp/husk), bukan kulit tanduk atau parchment, dihaluskan dan dicampurkan dengan tanah liat sebagai bahan pembentuk pori.</p></div>
+      </aside>
+    </div>
+    <p class="prototype-note">Catatan: model 3D ini adalah visualisasi konseptual untuk edukasi, bukan hasil pemindaian produk atau bukti struktur pori aktual. Bentuk, komposisi, dan kinerja final mengikuti hasil fabrikasi serta pengujian.</p>
+  </div></section>
+
+  <section class="learn-section section-wrap" id="learn"><div class="section-kicker">03 / LEARNING CORNER</div>
+    <div class="section-heading"><div><h2>Belajar dari air,<br><em>memahami akar.</em></h2></div><p>Pelajari prinsip dasar irigasi kendi dan alur edukasi penanaman. Petunjuk operasional akhir harus disesuaikan dengan ukuran kendi, jenis tanah, dan hasil uji lapangan.</p></div>
+    <div class="learning-grid">
+      <article class="learn-card learn-card-main"><div class="learn-number">01 / PRINSIP</div><div class="learn-illustration">◉</div><h3>Apa itu irigasi kendi?</h3><p>Wadah berpori ditempatkan di dalam tanah. Air dapat bergerak melalui dinding kendi menuju tanah di sekitarnya mengikuti perbedaan kondisi air.</p><a href="#guide">Baca alur belajar ↗</a></article>
+      <article class="learn-card"><div class="learn-number">02 / PERSIAPAN</div><div class="learn-icon">♧</div><h3>Kenali media tanam</h3><p>Amati tekstur tanah, kondisi awal lahan, dan kebutuhan tanaman sebelum menentukan penempatan kendi.</p><a href="#guide">Pelajari ↗</a></article>
+      <article class="learn-card"><div class="learn-number">03 / PENGAMATAN</div><div class="learn-icon">⌁</div><h3>Amati kelembapan</h3><p>Catat perubahan kelembapan tanah dan respons tanaman. Jangan menganggap laju rembesan sama pada semua kondisi.</p><a href="#guide">Pelajari ↗</a></article>
+    </div>
+    <div class="guide-strip" id="guide"><div><span class="eyebrow">LEARNING PATH</span><h3>Mulai dari dasar, pahami prosesnya.</h3></div><div class="guide-steps"><span>01 Kenali sistem</span><b>→</b><span>02 Siapkan lahan</span><b>→</b><span>03 Amati & catat</span></div></div>
+    <div class="science-note"><strong>Prinsip yang perlu diingat</strong><p>Rembesan air dipengaruhi oleh karakteristik dinding kendi, kondisi tanah, tinggi air, dan perbedaan potensial air. Klaim penghematan air atau peningkatan pertumbuhan tanaman baru dapat disampaikan setelah pengujian dan validasi data.</p></div>
+  </section>
+
+  <section class="ar-section" id="ar"><div class="section-wrap ar-layout"><div><div class="section-kicker">04 / AUGMENTED REALITY & QR</div><h2>Bawa kendi<br><em>ke ruang nyata.</em></h2><p>Gunakan fitur AR untuk menampilkan model kendi secara virtual di lingkungan sekitar melalui perangkat yang mendukung. Pada ponsel yang belum mendukung AR, model 3D tetap dapat diputar di halaman ini.</p><button class="button button-primary" id="launchAR" type="button">Buka pengalaman AR ↗</button><p class="ar-help" id="arHelp">AR memerlukan perangkat/browser yang kompatibel dan izin akses kamera.</p></div>
+      <div class="ar-card"><div class="ar-qr-art"><div class="qr-faux" aria-hidden="true"><span></span><span></span><span></span><i></i></div></div><div><span class="eyebrow">SCAN • EXPLORE • LEARN</span><h3>Dari gantungan kunci ke ruang belajar digital.</h3><p>QR Code pada merchandise dirancang untuk mengarahkan pengguna ke website resmi TIRTA-ROOT, tempat modul edukasi dan visualisasi AR dapat diakses.</p><small>Ilustrasi QR pada halaman ini bukan QR produk final. Buat QR Code final setelah alamat website dan desain merchandise ditetapkan.</small></div></div>
+    </div></section>
+
+  <section class="process-section section-wrap"><div class="section-kicker">05 / PROPOSED MATERIAL PROCESS</div><div class="section-heading"><div><h2>Dari limbah kopi<br><em>menjadi inovasi.</em></h2></div><p>Alur fabrikasi yang direncanakan dalam esai. Pelaksanaan teknis membutuhkan pengendalian proses bersama perajin atau laboratorium.</p></div>
+    <div class="process-grid"><article><b>01</b><h3>Persiapan</h3><p>Kulit buah kopi dikumpulkan, dibersihkan, dan dikeringkan hingga kadar air stabil.</p></article><article><b>02</b><h3>Pengolahan</h3><p>Bahan dihaluskan dan diayak agar ukuran partikel lebih seragam.</p></article><article><b>03</b><h3>Pencampuran</h3><p>Biomassa dicampurkan dengan tanah liat mengikuti formulasi perlakuan.</p></article><article><b>04</b><h3>Pencetakan & bakar</h3><p>Kendi dibentuk, dikeringkan bertahap, lalu dibakar dengan pengendalian suhu.</p></article><article><b>05</b><h3>Pengujian</h3><p>Sampel diuji untuk menilai porositas, daya serap, permeabilitas, kuat tekan, dan laju rembesan.</p></article></div>
+    <div class="formula-table-wrap"><h3>Rancangan formulasi awal</h3><p>Persentase berbasis massa kering sesuai rancangan esai, bukan hasil formula terbaik.</p><table><thead><tr><th>Perlakuan</th><th>Tanah liat</th><th>Kulit buah kopi</th><th>Peran</th></tr></thead><tbody><tr><td>P0</td><td>100%</td><td>0%</td><td>Kontrol</td></tr><tr><td>P1</td><td>95%</td><td>5%</td><td>Perlakuan awal</td></tr><tr><td>P2</td><td>90%</td><td>10%</td><td>Perlakuan awal</td></tr><tr><td>P3</td><td>85%</td><td>15%</td><td>Perlakuan awal</td></tr></tbody></table></div>
+  </section>
+
+  <section class="video-section" id="videos"><div class="section-wrap video-layout"><div><div class="section-kicker">06 / VIDEO EDUKASI</div><h2>Belajar visual,<br><em>lebih mudah dipahami.</em></h2><p>Video animasi dapat menjelaskan proses pengolahan bahan, prinsip rembesan air, penempatan kendi, dan pengamatan tanaman secara ringkas.</p><a class="button button-light" href="#contact">Usulkan konten video ↗</a></div>
+      <div class="video-placeholder"><div class="play-button">▶</div><strong>VIDEO EDUKASI TIRTA-ROOT</strong><span>Video akan ditambahkan setelah materi final dipilih.</span><small>RUANG VIDEO • SIAP DIISI</small></div>
+    </div></section>
+
+  <section class="contact-section section-wrap" id="contact"><div class="contact-card"><div><div class="section-kicker">07 / CONNECT WITH US</div><h2>Mari tumbuh<br><em>bersama.</em></h2><p>Kenali inovasi, bagikan pengalaman, dan dukung pembelajaran pertanian berkelanjutan bersama TIRTA-ROOT.</p></div><div class="contact-side"><span class="contact-symbol">✳</span><h3>TIRTA-ROOT</h3><p>Inovasi Kendi Kulit Kopi • AR & QR</p><a href="mailto:alamat-email-tim@example.com">Hubungi tim ↗</a><small>Alamat email masih contoh. Ganti dengan kontak resmi sebelum website dipublikasikan untuk penilaian.</small></div></div></section>
+</main>
+<footer><a class="footer-brand" href="#home">TIRTA-ROOT</a><span>Water sustains. Roots thrive.</span><span>© 2027 TIRTA-ROOT</span></footer>
+<script src="script.js"></script>
+</body></html>
