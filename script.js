@@ -48,7 +48,7 @@ const resetButton = document.getElementById('resetView');
 const launchAR = document.getElementById('launchAR');
 const modelStatus = document.getElementById('modelStatus');
 resetButton.addEventListener('click', () => {
-  model.cameraOrbit = '25deg 72deg 3.6m';
+  model.cameraOrbit = '25deg 72deg 6m';
   model.fieldOfView = '30deg';
   model.autoRotate = true;
 });
@@ -56,7 +56,7 @@ model.addEventListener('load', () => {
   modelStatus.textContent = 'Model 3D siap dijelajahi.';
 });
 model.addEventListener('error', () => {
-  modelStatus.textContent = 'Model belum berhasil dimuat. Periksa koneksi internet dan file GLB di folder assets.';
+  modelStatus.textContent = 'Model belum berhasil dimuat. Periksa koneksi internet dan file GLB.';
 });
 launchAR.addEventListener('click', async () => {
   if (!model.loaded) {

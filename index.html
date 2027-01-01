@@ -39,10 +39,27 @@
     <div class="section-heading"><div><div class="section-kicker">02 / INTERACTIVE PRODUCT</div><h2>Kenali kendi<br><em>dari setiap sisi.</em></h2></div><p>Putar model 3D, perbesar untuk mengamati bentuk, lalu pilih topik untuk memahami rancangan material dan prinsip kerja TIRTA-ROOT.</p></div>
     <div class="explorer">
       <div class="viewer-panel"><div class="viewer-top"><span><i></i> 3D PRODUCT EXPLORER</span><span class="drag-hint">DRAG • ZOOM • ROTATE</span></div>
-     <model-viewer id="potModel" src="tirta-root-kendi-concept.glb"alt="Model konseptual 3D kendi TIRTA-ROOT"camera-controlsauto-rotaterotation-per-second="12deg"shadow-intensity="0.7"exposure="1.05"environment-image="neutral"camera-orbit="0deg 75deg 4m"min-camera-orbit="auto 25deg 3m"max-camera-orbit="auto 110deg 6m"camera-target="0m 1.15m 0m"field-of-view="30deg"arar-modes="webxr scene-viewer quick-look"ar-scale="auto"interaction-prompt="auto">
-          <button class="ar-hotspot" slot="hotspot-rim" data-position="0m 1.92m 0m" data-normal="0m 1m 0m" aria-label="Informasi leher kendi">LEHER</button>
-          <button class="ar-hotspot" slot="hotspot-wall" data-position="0.72m 1.0m 0m" data-normal="1m 0m 0m" aria-label="Informasi dinding kendi">DINDING</button>
-          <button class="ar-hotspot" slot="hotspot-base" data-position="0m 0.2m 0.4m" data-normal="0m 0m 1m" aria-label="Informasi dasar kendi">DASAR</button>
+     <model-viewer id="potModel"
+        src="tirta-root-kendi-concept.glb"
+        alt="Model konseptual 3D kendi TIRTA-ROOT"
+        camera-controls
+        auto-rotate
+        rotation-per-second="12deg"
+        shadow-intensity="0.7"
+        exposure="1.05"
+        environment-image="neutral"
+        camera-orbit="0deg 75deg 6m"
+        min-camera-orbit="auto 25deg 4m"
+        max-camera-orbit="auto 110deg 9m"
+        camera-target="0m 1.08m 0m"
+        field-of-view="30deg"
+        ar
+        ar-modes="webxr scene-viewer quick-look"
+        ar-scale="auto"
+        interaction-prompt="auto">
+          <button class="ar-hotspot" slot="hotspot-rim" data-position="0m 2.17m 0.44m" data-normal="0m 1m 0m" aria-label="Informasi leher kendi">LEHER</button>
+          <button class="ar-hotspot" slot="hotspot-wall" data-position="0.88m 1m 0m" data-normal="1m 0m 0m" aria-label="Informasi dinding kendi">DINDING</button>
+          <button class="ar-hotspot" slot="hotspot-base" data-position="0m 0.2m 0.56m" data-normal="0m 0m 1m" aria-label="Informasi dasar kendi">DASAR</button>
           <div class="model-loading" slot="poster">Menyiapkan model kendi 3D…</div>
         </model-viewer>
         <div class="viewer-bottom"><span>MODEL KONSEPTUAL • 360°</span><button id="resetView" type="button">↺ Atur ulang</button></div>
