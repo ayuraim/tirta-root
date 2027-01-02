@@ -48,7 +48,7 @@ const resetButton = document.getElementById('resetView');
 const launchAR = document.getElementById('launchAR');
 const modelStatus = document.getElementById('modelStatus');
 resetButton.addEventListener('click', () => {
-  model.cameraOrbit = '25deg 72deg 6m';
+  model.cameraOrbit = '25deg 72deg 0.83m';
   model.fieldOfView = '30deg';
   model.autoRotate = true;
 });
