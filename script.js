@@ -68,6 +68,10 @@ launchAR.addEventListener('click', async () => {
     document.getElementById('arHelp').textContent = 'Browser ini belum menyediakan fitur AR melalui model-viewer. Gunakan Chrome pada perangkat Android yang mendukung AR atau jelajahi model 3D di atas.';
     return;
   }
+  if (!model.canActivateAR) {
+    document.getElementById('arHelp').textContent = 'AR tidak tersedia di sini. Buka halaman ini di HP: Chrome (Android dengan Layanan Google Play untuk AR) atau Safari (iPhone), bukan dari dalam aplikasi WhatsApp atau Instagram.';
+    return;
+  }
   try {
     await model.activateAR();
   } catch (error) {
